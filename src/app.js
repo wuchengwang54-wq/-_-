@@ -1,4 +1,4 @@
-const defaults={name:'',lines:['想你了，张洪彪小哥哥']};
+const defaults={name:'',lines:['想你了，小哥哥']};
 let card=defaults;
 const fromURL=new URLSearchParams(location.hash.slice(1));
 function parseCard(name,words){
